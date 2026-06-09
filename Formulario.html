@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formulario de Doação</title>
+	<link rel="icon" type="image/png" href="FAVICON.png">
+</head>
+<body>
+	<form>
+	  <fieldset>
+	  	<legend><small><b>Dados da Doação</b></small></legend>
+		<label for='nome'>Nome:</label><br>
+		<input type="text" name="nome" size='40' maxlength="30" minlength="3" required
+		placeholder="Nome completo"  tabindex="1">
+		<br>
+		<br>
+		<label for='idade'>E-mail</label><br>
+		<input type="number" name="email" size='1' maxlength="3" minlength="1" required
+		placeholder="joao@gmail.com" step="2" id='email' tabindex="2">
+		<br></br>
+		<label for="sexo">Telefone (Opcional)</label><br>
+		<input type="number" name="telefone" size='1' maxlength="3" minlength="1"
+		placeholder="(12)3456-7890" step="2" id='telefone' tabindex="3">
+		<br></br>
+		<label for='Data de Nascimento'>Valor da doação:<br></label>
+		<input type="checkbox" name="valor" id="valor">R$10<br>
+		<input type="checkbox" name="valor" id="valor">R$25<br>
+		<input type="checkbox" name="valor" id="valor">R$50<br>
+		<br>
+		<label>Forma de Pagamento:</label><br>
+		<input type="radio" name="pagamento" id="pagamento">Cartão de Crédito<br>
+		<input type="radio" name="pagamento" id="pagamento">Cartão de Débito<br>
+		<input type="radio" name="pagamento" id="pagamento">PIX<br>
+		<input type="radio" name="pagamento" id="pagamento">Boleto
+		<br><br>
+		<label for='senha'>Mensagem (Opcional):</label><br>
+		<input type="text" name="Mensagem" id="Mensagem">
+		<br>
+		<br>
+		<input type="checkbox" name="notificacoes" id="notificacoes">Desejo saber novidades do site por e-mail
+		<br>
+		<br>
+		<input type="checkbox" name="notificacoes" id="notificacoes" required>Concordo com os termos e condições
+		<br><br>
+		<input type="submit" value="Finalizar Doação">
+		<br><br>
+		<label for="Agradecimento"> Obrigado por doar!</label><br>
+	</form></fieldset>
+	<br>
+	<a align="center" href="trabalho.html">Voltar ao site principal</a>	
+</body>
+</html>
